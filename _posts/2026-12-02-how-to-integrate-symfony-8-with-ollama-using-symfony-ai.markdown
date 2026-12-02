@@ -955,22 +955,7 @@ Symfony AI is composed of multiple packages that you can use depending on your r
 | Platform bridges | Connect to Ollama, OpenAI, Gemini and other providers |
 | Store bridges    | Connect to supported vector storage systems           |
 
-# **15. Integration with Apache Solr**
-
-For your web archiving infrastructure, Symfony AI and Ollama could also provide an AI-powered search interface over archived website content.
-
-There are two possible implementations:
-
-| Approach     | Description                                                                                                      |
-| ------------ | ---------------------------------------------------------------------------------------------------------------- |
-| Tool calling | Register your PHP Solr search service as an AI tool. The agent decides when to perform a search.                 |
-| RAG          | Retrieve relevant Solr documents and provide their content directly to the AI model before generating an answer. |
-
-You could also generate vector embeddings using an Ollama embedding model such as `nomic-embed-text` and store those embeddings in a Solr `DenseVectorField`.
-
-I would initially recommend using your existing Solr full-text search infrastructure with RAG, and subsequently adding semantic search if necessary. This would avoid having to immediately generate embeddings for all your archived documents.
-
-# **16. Platform vs Agent**
+# **15. Platform vs Agent**
 
 | Feature                     | Platform           | Agent                   |
 | --------------------------- | ------------------ | ----------------------- |
